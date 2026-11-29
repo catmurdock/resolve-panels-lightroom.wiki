@@ -54,7 +54,7 @@ Shift+5;page:develop
 
 ### Lightroom plug-in
 
-Needs the [Lightroom plug-in](Lightroom-plug-in). Without it, the app falls back to keyboard shortcuts where possible and shows a message.
+Needs the [Lightroom plug-in](Lightroom-plugin). Without it, the app falls back to keyboard shortcuts where possible and shows a message.
 
 | Action | Does |
 |---|---|
