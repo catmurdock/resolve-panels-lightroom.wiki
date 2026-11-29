@@ -16,7 +16,7 @@ The app sits in the system tray, reads the Speed Editor directly (USB or Bluetoo
 
 - **[Jog wheel](Jog-wheel)**: steps per turn, fixed values per step, acceleration, minimum resistance
 - **[Customizing buttons](Customizing-buttons)**: press, long press, hold + wheel, macros, every action
-- **[Lightroom plug-in](Lightroom-plug-in)**: what it does in Library and Develop
+- **[Lightroom plug-in](Lightroom-plugin)**: what it does in Library and Develop
 - **[Devices](Devices)**: battery, USB/Bluetooth, several panels, other Blackmagic hardware
 - **[Settings reference](Settings-reference)**: every option explained
 - **[Troubleshooting](Troubleshooting)**: common problems and log files
