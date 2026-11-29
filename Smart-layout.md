@@ -20,7 +20,7 @@ Hold a button with your left hand and turn the wheel with your right. Order foll
 
 Tapping these buttons still does their normal action (see below). With hold + turn there is **no minimum resistance**: holding a button is always deliberate, so the first step comes right away.
 
-These work in **Library** (on all selected photos, like Quick Develop) and in **Develop**. The plug-in is needed; see [Lightroom plug-in](Lightroom-plug-in).
+These work in **Library** (on all selected photos, like Quick Develop) and in **Develop**. The plug-in is needed; see [Lightroom plug-in](Lightroom-plugin).
 
 ## Rating and flags
 
